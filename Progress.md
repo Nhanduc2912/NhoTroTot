@@ -69,10 +69,10 @@
 
 | #   | Task                                                    | Done | Commit | Ngày | Note |
 | --- | ------------------------------------------------------- | ---- | ------ | ---- | ---- |
-| 3.1 | API: POST /contracts (tạo HĐ) + Migration               | [x]  | TBD | 11/05 | —    |
-| 3.2 | API: GET /contracts, PATCH /contracts/{id}/terminate    | [x]  | TBD | 11/05 | —    |
-| 3.3 | Frontend: TenantsView — danh sách khách + HĐ (Landlord) | [x]  | TBD | 11/05 | —    |
-| 3.4 | Frontend: ContractView — xem HĐ của mình (Tenant)       | [x]  | TBD | 11/05 | —    |
+| 3.1 | API: POST /contracts (tạo HĐ) + Migration               | [x]  | 87a1588 | 11/05 | —    |
+| 3.2 | API: GET /contracts, PATCH /contracts/{id}/terminate    | [x]  | 87a1588 | 11/05 | —    |
+| 3.3 | Frontend: TenantsView — danh sách khách + HĐ (Landlord) | [x]  | 87a1588 | 11/05 | —    |
+| 3.4 | Frontend: ContractView — xem HĐ của mình (Tenant)       | [x]  | 87a1588 | 11/05 | —    |
 
 ---
 

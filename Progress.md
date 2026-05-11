@@ -44,11 +44,11 @@
 
 | #   | Task                                                 | Done | Commit | Ngày | Note |
 | --- | ---------------------------------------------------- | ---- | ------ | ---- | ---- |
-| 1.1 | ASP.NET Identity tích hợp, seed role Landlord/Tenant | [x]  | TBD    | 11/05 | —    |
-| 1.2 | API: POST /auth/register, POST /auth/login (JWT)     | [x]  | TBD    | 11/05 | —    |
-| 1.3 | API: POST /auth/refresh, GET /auth/me                | [x]  | TBD    | 11/05 | —    |
-| 1.4 | Frontend: trang Login + Register (2 role)            | [x]  | TBD    | 11/05 | —    |
-| 1.5 | Frontend: Pinia auth store + axios interceptor JWT   | [x]  | TBD    | 11/05 | —    |
+| 1.1 | ASP.NET Identity tích hợp, seed role Landlord/Tenant | [x]  | 1a5ed21 | 11/05 | —    |
+| 1.2 | API: POST /auth/register, POST /auth/login (JWT)     | [x]  | 1a5ed21 | 11/05 | —    |
+| 1.3 | API: POST /auth/refresh, GET /auth/me                | [x]  | 1a5ed21 | 11/05 | —    |
+| 1.4 | Frontend: trang Login + Register (2 role)            | [x]  | 1a5ed21 | 11/05 | —    |
+| 1.5 | Frontend: Pinia auth store + axios interceptor JWT   | [x]  | 1a5ed21 | 11/05 | —    |
 
 ---
 

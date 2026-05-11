@@ -56,12 +56,12 @@
 
 | #   | Task                                             | Done | Commit | Ngày | Note |
 | --- | ------------------------------------------------ | ---- | ------ | ---- | ---- |
-| 2.1 | API: CRUD Properties (khu trọ) — Landlord        | [x]  | TBD    | 11/05 | —    |
-| 2.2 | API: CRUD Rooms + PATCH status — Landlord        | [x]  | TBD    | 11/05 | —    |
-| 2.3 | API: GET /rooms (public, có filter quận/giá)     | [x]  | TBD    | 11/05 | —    |
-| 2.4 | Frontend: PropertiesView + RoomsView (Landlord)  | [x]  | TBD    | 11/05 | —    |
-| 2.5 | Frontend: HomeView tìm phòng + bộ lọc (Tenant)   | [x]  | TBD    | 11/05 | —    |
-| 2.6 | Frontend: Leaflet map hiển thị phòng trên bản đồ | [x]  | TBD    | 11/05 | —    |
+| 2.1 | API: CRUD Properties (khu trọ) — Landlord        | [x]  | a22d2cc | 11/05 | —    |
+| 2.2 | API: CRUD Rooms + PATCH status — Landlord        | [x]  | a22d2cc | 11/05 | —    |
+| 2.3 | API: GET /rooms (public, có filter quận/giá)     | [x]  | a22d2cc | 11/05 | —    |
+| 2.4 | Frontend: PropertiesView + RoomsView (Landlord)  | [x]  | a22d2cc | 11/05 | —    |
+| 2.5 | Frontend: HomeView tìm phòng + bộ lọc (Tenant)   | [x]  | a22d2cc | 11/05 | —    |
+| 2.6 | Frontend: Leaflet map hiển thị phòng trên bản đồ | [x]  | a22d2cc | 11/05 | —    |
 
 ---
 

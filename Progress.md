@@ -113,9 +113,9 @@
 
 | #   | Task                                           | Done | Commit | Ngày | Note |
 | --- | ---------------------------------------------- | ---- | ------ | ---- | ---- |
-| 7.1 | API: CRUD /roommates/profile (Tenant)          | [x]  | TBD | 11/05 | —    |
-| 7.2 | Python: Cosine Similarity matching service     | [x]  | TBD | 11/05 | —    |
-| 7.3 | Frontend: RoommateView — hồ sơ + kết quả gợi ý | [x]  | TBD | 11/05 | —    |
+| 7.1 | API: CRUD /roommates/profile (Tenant)          | [x]  | 2f4fba7 | 11/05 | —    |
+| 7.2 | Python: Cosine Similarity matching service     | [x]  | 2f4fba7 | 11/05 | —    |
+| 7.3 | Frontend: RoommateView — hồ sơ + kết quả gợi ý | [x]  | 2f4fba7 | 11/05 | —    |
 
 ---
 

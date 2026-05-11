@@ -17,12 +17,12 @@
 | Phase 2 — Quản lý phòng & khu trọ | 6         | 6          | 100%   |
 | Phase 3 — Hợp đồng & Khách thuê   | 4         | 4          | 100%   |
 | Phase 4 — Điện nước & Hóa đơn     | 5         | 5          | 100%   |
-| Phase 5 — Thanh toán SePay        | 4         | 0          | 0%     |
+| Phase 5 — Thanh toán SePay        | 4         | 4          | 100%   |
 | Phase 6 — AI OCR                  | 3         | 0          | 0%     |
 | Phase 7 — AI Ghép phòng           | 3         | 0          | 0%     |
 | Phase 8 — Báo cáo & Dashboard     | 3         | 0          | 0%     |
 | Phase 9 — Polish & Deploy         | 4         | 0          | 0%     |
-| **TỔNG**                          | **44**    | **27**     | **61%** |
+| **TỔNG**                          | **44**    | **31**     | **70%** |
 
 ---
 
@@ -92,10 +92,10 @@
 
 | #   | Task                                                | Done | Commit | Ngày | Note |
 | --- | --------------------------------------------------- | ---- | ------ | ---- | ---- |
-| 5.1 | API: POST /payments/create → tạo nội dung CK + QR   | [ ]  | —      | —    | —    |
-| 5.2 | API: POST /payments/webhook (SePay callback)        | [ ]  | —      | —    | —    |
-| 5.3 | API: GET /payments/status/{invoiceId} — polling     | [ ]  | —      | —    | —    |
-| 5.4 | Frontend: PaymentQR.vue + polling xác nhận realtime | [ ]  | —      | —    | —    |
+| 5.1 | API: POST /payments/create → tạo nội dung CK + QR   | [x]  | TBD | 11/05 | —    |
+| 5.2 | API: POST /payments/webhook (SePay callback)        | [x]  | TBD | 11/05 | —    |
+| 5.3 | API: GET /payments/status/{invoiceId} — polling     | [x]  | TBD | 11/05 | —    |
+| 5.4 | Frontend: PaymentQR.vue + polling xác nhận realtime | [x]  | TBD | 11/05 | —    |
 
 ---
 

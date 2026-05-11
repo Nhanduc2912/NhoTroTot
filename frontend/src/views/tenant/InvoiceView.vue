@@ -69,27 +69,85 @@
         </div>
 
         <div v-if="invoice.status !== 'Paid'" class="mt-4">
-            <button class="w-full bg-primary text-white py-2 rounded-lg font-medium hover:bg-primary-hover transition-colors">
+            <button @click="openPaymentModal(invoice.id)" class="w-full bg-primary text-white py-2 rounded-lg font-medium hover:bg-primary-hover transition-colors">
                 Thanh toán ngay
             </button>
         </div>
 
       </div>
     </div>
+
+    <!-- Modal Thanh Toán -->
+    <div v-if="showPaymentModal" class="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
+      <div class="bg-white rounded-xl shadow-lg p-6 max-w-sm w-full relative">
+        <button @click="closePaymentModal" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+           </svg>
+        </button>
+        <h2 class="text-xl font-bold mb-4 text-center">Thanh toán SePay</h2>
+        
+        <div v-if="loadingPayment" class="flex justify-center py-10">
+          <div class="animate-spin rounded-full h-8 w-8 border-4 border-primary border-t-transparent"></div>
+        </div>
+        
+        <div v-else-if="paymentError" class="bg-red-50 text-red-600 p-4 rounded-lg text-sm text-center">
+          {{ paymentError }}
+        </div>
+
+        <PaymentQR v-else-if="paymentData" :payment="paymentData" :invoice-id="selectedInvoiceId" @paid="handlePaidSuccess" />
+      </div>
+    </div>
   </div>
 </template>
 
 <script setup>
-import { onMounted } from 'vue';
+import { ref, onMounted } from 'vue';
 import { useInvoiceStore } from '@/stores/invoice.store';
 import { storeToRefs } from 'pinia';
 import { formatVND } from '@/utils/currency';
 import { formatDate } from '@/utils/date';
+import * as paymentApi from '@/api/payment.api';
+import PaymentQR from '@/components/payment/PaymentQR.vue';
 
 const store = useInvoiceStore();
 const { invoices, loading, error } = storeToRefs(store);
 
+const showPaymentModal = ref(false);
+const selectedInvoiceId = ref(null);
+const paymentData = ref(null);
+const loadingPayment = ref(false);
+const paymentError = ref(null);
+
 onMounted(() => {
   store.fetchInvoices();
 });
+
+const openPaymentModal = async (invoiceId) => {
+  selectedInvoiceId.value = invoiceId;
+  showPaymentModal.value = true;
+  loadingPayment.value = true;
+  paymentError.value = null;
+  paymentData.value = null;
+
+  try {
+    paymentData.value = await paymentApi.createPaymentInfo(invoiceId);
+  } catch (err) {
+    paymentError.value = err.message || 'Không thể tạo mã QR thanh toán';
+  } finally {
+    loadingPayment.value = false;
+  }
+};
+
+const closePaymentModal = () => {
+  showPaymentModal.value = false;
+  paymentData.value = null;
+};
+
+const handlePaidSuccess = () => {
+  setTimeout(() => {
+    closePaymentModal();
+    store.fetchInvoices(); // Refresh danh sách hóa đơn
+  }, 2000); // Đóng popup sau 2 giây
+};
 </script>

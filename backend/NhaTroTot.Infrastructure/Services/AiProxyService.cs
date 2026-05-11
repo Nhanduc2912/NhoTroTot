@@ -1,5 +1,7 @@
 using NhaTroTot.Core.DTOs.Meter;
+using NhaTroTot.Core.DTOs.Roommate;
 using NhaTroTot.Core.Interfaces;
+using System.Collections.Generic;
 using System.IO;
 using System.Net.Http;
 using System.Net.Http.Json;
@@ -29,5 +31,12 @@ public class AiProxyService : IAiProxyService
 
         return await resp.Content.ReadFromJsonAsync<OcrResultDto>()
             ?? new OcrResultDto(null, 0, "failed");
+    }
+
+    public async Task<List<MatchResultDto>> GetRoommateMatchesAsync(MatchRequestDto request)
+    {
+        var resp = await _http.PostAsJsonAsync("/matching/roommates", request);
+        resp.EnsureSuccessStatusCode();
+        return await resp.Content.ReadFromJsonAsync<List<MatchResultDto>>() ?? new List<MatchResultDto>();
     }
 }

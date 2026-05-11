@@ -19,10 +19,10 @@
 | Phase 4 — Điện nước & Hóa đơn     | 5         | 5          | 100%   |
 | Phase 5 — Thanh toán SePay        | 4         | 4          | 100%   |
 | Phase 6 — AI OCR                  | 3         | 3          | 100%   |
-| Phase 7 — AI Ghép phòng           | 3         | 0          | 0%     |
+| Phase 7 — AI Ghép phòng           | 3         | 3          | 100%   |
 | Phase 8 — Báo cáo & Dashboard     | 3         | 0          | 0%     |
 | Phase 9 — Polish & Deploy         | 4         | 0          | 0%     |
-| **TỔNG**                          | **44**    | **34**     | **77%** |
+| **TỔNG**                          | **44**    | **37**     | **84%** |
 
 ---
 
@@ -113,9 +113,9 @@
 
 | #   | Task                                           | Done | Commit | Ngày | Note |
 | --- | ---------------------------------------------- | ---- | ------ | ---- | ---- |
-| 7.1 | API: CRUD /roommates/profile (Tenant)          | [ ]  | —      | —    | —    |
-| 7.2 | Python: Cosine Similarity matching service     | [ ]  | —      | —    | —    |
-| 7.3 | Frontend: RoommateView — hồ sơ + kết quả gợi ý | [ ]  | —      | —    | —    |
+| 7.1 | API: CRUD /roommates/profile (Tenant)          | [x]  | TBD | 11/05 | —    |
+| 7.2 | Python: Cosine Similarity matching service     | [x]  | TBD | 11/05 | —    |
+| 7.3 | Frontend: RoommateView — hồ sơ + kết quả gợi ý | [x]  | TBD | 11/05 | —    |
 
 ---
 

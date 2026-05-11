@@ -80,11 +80,11 @@
 
 | #   | Task                                                 | Done | Commit | Ngày | Note |
 | --- | ---------------------------------------------------- | ---- | ------ | ---- | ---- |
-| 4.1 | API: POST /meters (nhập chỉ số thủ công)             | [x]  | TBD | 11/05 | —    |
-| 4.2 | Logic tính hóa đơn tự động (InvoiceService)          | [x]  | TBD | 11/05 | —    |
-| 4.3 | API: POST /invoices/generate từ meterId              | [x]  | TBD | 11/05 | —    |
-| 4.4 | Frontend: MeterView — form nhập chỉ số (Landlord)    | [x]  | TBD | 11/05 | —    |
-| 4.5 | Frontend: InvoicesView — danh sách hóa đơn cả 2 role | [x]  | TBD | 11/05 | —    |
+| 4.1 | API: POST /meters (nhập chỉ số thủ công)             | [x]  | 3e46198 | 11/05 | —    |
+| 4.2 | Logic tính hóa đơn tự động (InvoiceService)          | [x]  | 3e46198 | 11/05 | —    |
+| 4.3 | API: POST /invoices/generate từ meterId              | [x]  | 3e46198 | 11/05 | —    |
+| 4.4 | Frontend: MeterView — form nhập chỉ số (Landlord)    | [x]  | 3e46198 | 11/05 | —    |
+| 4.5 | Frontend: InvoicesView — danh sách hóa đơn cả 2 role | [x]  | 3e46198 | 11/05 | —    |
 
 ---
 

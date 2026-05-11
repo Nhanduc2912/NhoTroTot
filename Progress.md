@@ -15,14 +15,14 @@
 | Phase 0 — Setup & Infrastructure  | 7         | 7          | 100%   |
 | Phase 1 — Auth & Core Models      | 5         | 5          | 100%   |
 | Phase 2 — Quản lý phòng & khu trọ | 6         | 6          | 100%   |
-| Phase 3 — Hợp đồng & Khách thuê   | 4         | 0          | 0%     |
+| Phase 3 — Hợp đồng & Khách thuê   | 4         | 4          | 100%   |
 | Phase 4 — Điện nước & Hóa đơn     | 5         | 0          | 0%     |
 | Phase 5 — Thanh toán SePay        | 4         | 0          | 0%     |
 | Phase 6 — AI OCR                  | 3         | 0          | 0%     |
 | Phase 7 — AI Ghép phòng           | 3         | 0          | 0%     |
 | Phase 8 — Báo cáo & Dashboard     | 3         | 0          | 0%     |
 | Phase 9 — Polish & Deploy         | 4         | 0          | 0%     |
-| **TỔNG**                          | **44**    | **18**     | **40%** |
+| **TỔNG**                          | **44**    | **22**     | **50%** |
 
 ---
 
@@ -69,10 +69,10 @@
 
 | #   | Task                                                    | Done | Commit | Ngày | Note |
 | --- | ------------------------------------------------------- | ---- | ------ | ---- | ---- |
-| 3.1 | API: POST /contracts (tạo HĐ) + Migration               | [ ]  | —      | —    | —    |
-| 3.2 | API: GET /contracts, PATCH /contracts/{id}/terminate    | [ ]  | —      | —    | —    |
-| 3.3 | Frontend: TenantsView — danh sách khách + HĐ (Landlord) | [ ]  | —      | —    | —    |
-| 3.4 | Frontend: ContractView — xem HĐ của mình (Tenant)       | [ ]  | —      | —    | —    |
+| 3.1 | API: POST /contracts (tạo HĐ) + Migration               | [x]  | TBD | 11/05 | —    |
+| 3.2 | API: GET /contracts, PATCH /contracts/{id}/terminate    | [x]  | TBD | 11/05 | —    |
+| 3.3 | Frontend: TenantsView — danh sách khách + HĐ (Landlord) | [x]  | TBD | 11/05 | —    |
+| 3.4 | Frontend: ContractView — xem HĐ của mình (Tenant)       | [x]  | TBD | 11/05 | —    |
 
 ---
 

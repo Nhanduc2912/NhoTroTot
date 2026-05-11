@@ -92,10 +92,10 @@
 
 | #   | Task                                                | Done | Commit | Ngày | Note |
 | --- | --------------------------------------------------- | ---- | ------ | ---- | ---- |
-| 5.1 | API: POST /payments/create → tạo nội dung CK + QR   | [x]  | TBD | 11/05 | —    |
-| 5.2 | API: POST /payments/webhook (SePay callback)        | [x]  | TBD | 11/05 | —    |
-| 5.3 | API: GET /payments/status/{invoiceId} — polling     | [x]  | TBD | 11/05 | —    |
-| 5.4 | Frontend: PaymentQR.vue + polling xác nhận realtime | [x]  | TBD | 11/05 | —    |
+| 5.1 | API: POST /payments/create → tạo nội dung CK + QR   | [x]  | 1891eda | 11/05 | —    |
+| 5.2 | API: POST /payments/webhook (SePay callback)        | [x]  | 1891eda | 11/05 | —    |
+| 5.3 | API: GET /payments/status/{invoiceId} — polling     | [x]  | 1891eda | 11/05 | —    |
+| 5.4 | Frontend: PaymentQR.vue + polling xác nhận realtime | [x]  | 1891eda | 11/05 | —    |
 
 ---
 

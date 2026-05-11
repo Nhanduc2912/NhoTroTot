@@ -123,9 +123,9 @@
 
 | #   | Task                                                  | Done | Commit | Ngày | Note |
 | --- | ----------------------------------------------------- | ---- | ------ | ---- | ---- |
-| 8.1 | API: GET /reports/revenue + /reports/debt             | [ ]  | —      | —    | —    |
-| 8.2 | Frontend: DashboardView (Landlord) — cards tổng quan  | [ ]  | —      | —    | —    |
-| 8.3 | Frontend: ReportsView — Chart.js doanh thu theo tháng | [ ]  | —      | —    | —    |
+| 8.1 | API: GET /reports/revenue + /reports/debt             | [x]  | 00770ea | 11/05 | —    |
+| 8.2 | Frontend: DashboardView (Landlord) — cards tổng quan  | [x]  | 00770ea | 11/05 | —    |
+| 8.3 | Frontend: ReportsView — Chart.js doanh thu theo tháng | [x]  | 00770ea | 11/05 | —    |
 
 ---
 

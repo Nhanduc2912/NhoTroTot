@@ -12,7 +12,7 @@
 
 | Phase                             | Tổng task | Hoàn thành | %      |
 | --------------------------------- | --------- | ---------- | ------ |
-| Phase 0 — Setup & Infrastructure  | 7         | 0          | 0%     |
+| Phase 0 — Setup & Infrastructure  | 7         | 7          | 100%   |
 | Phase 1 — Auth & Core Models      | 5         | 0          | 0%     |
 | Phase 2 — Quản lý phòng & khu trọ | 6         | 0          | 0%     |
 | Phase 3 — Hợp đồng & Khách thuê   | 4         | 0          | 0%     |
@@ -22,7 +22,7 @@
 | Phase 7 — AI Ghép phòng           | 3         | 0          | 0%     |
 | Phase 8 — Báo cáo & Dashboard     | 3         | 0          | 0%     |
 | Phase 9 — Polish & Deploy         | 4         | 0          | 0%     |
-| **TỔNG**                          | **44**    | **0**      | **0%** |
+| **TỔNG**                          | **44**    | **7**      | **16%** |
 
 ---
 
@@ -30,13 +30,13 @@
 
 | #   | Task                                                      | Done | Commit | Ngày | Note |
 | --- | --------------------------------------------------------- | ---- | ------ | ---- | ---- |
-| 0.1 | Khởi tạo repo + branch develop                            | [ ]  | —      | —    | —    |
-| 0.2 | Tạo solution ASP.NET Core 8 (Api + Core + Infrastructure) | [ ]  | —      | —    | —    |
-| 0.3 | Setup EF Core + PostgreSQL + AppDbContext                 | [ ]  | —      | —    | —    |
-| 0.4 | Tạo tất cả Entities + Enums + Migration đầu tiên          | [ ]  | —      | —    | —    |
-| 0.5 | Setup VueJS 3 + Vite + Tailwind v4 + Pinia + Router       | [ ]  | —      | —    | —    |
-| 0.6 | Setup Python FastAPI + venv + requirements.txt            | [ ]  | —      | —    | —    |
-| 0.7 | Docker Compose cho PostgreSQL + pgAdmin                   | [ ]  | —      | —    | —    |
+| 0.1 | Khởi tạo repo + branch develop                            | [x]  | 177cfb3 | 11/05 | —    |
+| 0.2 | Tạo solution ASP.NET Core 8 (Api + Core + Infrastructure) | [x]  | 177cfb3 | 11/05 | —    |
+| 0.3 | Setup EF Core + PostgreSQL + AppDbContext                 | [x]  | 177cfb3 | 11/05 | —    |
+| 0.4 | Tạo tất cả Entities + Enums + Migration đầu tiên          | [x]  | 177cfb3 | 11/05 | —    |
+| 0.5 | Setup VueJS 3 + Vite + Tailwind v4 + Pinia + Router       | [x]  | 177cfb3 | 11/05 | —    |
+| 0.6 | Setup Python FastAPI + venv + requirements.txt            | [x]  | 177cfb3 | 11/05 | —    |
+| 0.7 | Docker Compose cho PostgreSQL + pgAdmin                   | [x]  | 177cfb3 | 11/05 | —    |
 
 ---
 

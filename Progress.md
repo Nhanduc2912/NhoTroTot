@@ -103,9 +103,9 @@
 
 | #   | Task                                            | Done | Commit | Ngày | Note |
 | --- | ----------------------------------------------- | ---- | ------ | ---- | ---- |
-| 6.1 | Python: OCR service (EasyOCR + OpenCV pipeline) | [x]  | TBD | 11/05 | —    |
-| 6.2 | FastAPI: POST /ocr/meter endpoint               | [x]  | TBD | 11/05 | —    |
-| 6.3 | Backend proxy + Frontend OcrUploader.vue        | [x]  | TBD | 11/05 | —    |
+| 6.1 | Python: OCR service (EasyOCR + OpenCV pipeline) | [x]  | 7b242eb | 11/05 | —    |
+| 6.2 | FastAPI: POST /ocr/meter endpoint               | [x]  | 7b242eb | 11/05 | —    |
+| 6.3 | Backend proxy + Frontend OcrUploader.vue        | [x]  | 7b242eb | 11/05 | —    |
 
 ---
 

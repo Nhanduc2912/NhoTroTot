@@ -62,6 +62,8 @@ builder.Services.AddScoped<IMeterService, MeterService>();
 builder.Services.AddScoped<IInvoiceService, InvoiceService>();
 builder.Services.AddScoped<IPaymentService, PaymentService>();
 builder.Services.AddScoped<INotificationService, NotificationService>();
+builder.Services.AddHttpClient<IAiProxyService, AiProxyService>(c =>
+    c.BaseAddress = new Uri(builder.Configuration["AiService:BaseUrl"]!));
 
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();

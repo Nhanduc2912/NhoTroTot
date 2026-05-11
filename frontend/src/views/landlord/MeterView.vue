@@ -25,6 +25,14 @@
             <h3 class="text-lg font-bold text-gray-900 mb-4">Nhập chỉ số tháng này</h3>
             <form @submit.prevent="submitMeter" class="space-y-4">
                 <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">AI Nhận diện (Tùy chọn)</label>
+                    <OcrUploader @result="handleOcrResult" @error="handleOcrError" />
+                    <div v-if="ocrMessage" :class="ocrIsError ? 'text-red-500' : 'text-blue-600'" class="text-sm mt-2 text-center font-medium">
+                       {{ ocrMessage }}
+                    </div>
+                </div>
+
+                <div>
                     <label class="block text-sm font-medium text-gray-700">Ngày ghi</label>
                     <input type="date" v-model="form.readingDate" required class="mt-1 block w-full border border-gray-300 rounded-lg px-3 py-2" />
                 </div>
@@ -34,8 +42,8 @@
                         <input type="number" step="0.1" v-model="form.electricOld" required class="mt-1 block w-full border border-gray-300 rounded-lg px-3 py-2" />
                     </div>
                     <div>
-                        <label class="block text-sm font-medium text-gray-700">Điện mới</label>
-                        <input type="number" step="0.1" v-model="form.electricNew" required class="mt-1 block w-full border border-gray-300 rounded-lg px-3 py-2" />
+                        <label class="block text-sm font-medium text-gray-700">Điện mới <span v-if="isOcrActive" class="text-xs text-blue-500">(AI)</span></label>
+                        <input type="number" step="0.1" v-model="form.electricNew" required class="mt-1 block w-full border border-gray-300 rounded-lg px-3 py-2" :class="{'border-blue-300 bg-blue-50': isOcrActive}" />
                     </div>
                 </div>
                 <div class="grid grid-cols-2 gap-4">
@@ -89,6 +97,7 @@ import { useRoomStore } from '@/stores/room.store';
 import { useMeterStore } from '@/stores/meter.store';
 import { useInvoiceStore } from '@/stores/invoice.store';
 import { formatDate } from '@/utils/date';
+import OcrUploader from '@/components/meter/OcrUploader.vue';
 
 const roomStore = useRoomStore();
 const meterStore = useMeterStore();
@@ -96,6 +105,10 @@ const invoiceStore = useInvoiceStore();
 
 const selectedRoomId = ref('');
 const submitting = ref(false);
+
+const ocrMessage = ref('');
+const ocrIsError = ref(false);
+const isOcrActive = ref(false);
 
 const availableRooms = computed(() => roomStore.rooms.filter(r => r.status === 'Occupied'));
 
@@ -127,6 +140,33 @@ const loadMeters = async () => {
     }
     form.electricNew = form.electricOld;
     form.waterNew = form.waterOld;
+    
+    ocrMessage.value = '';
+    isOcrActive.value = false;
+};
+
+const handleOcrResult = (result) => {
+    isOcrActive.value = false;
+    ocrIsError.value = false;
+
+    if (result.message === 'failed' || !result.reading) {
+        ocrIsError.value = true;
+        ocrMessage.value = 'AI không thể nhận diện chữ số. Vui lòng nhập tay.';
+    } else {
+        form.electricNew = parseFloat(result.reading);
+        isOcrActive.value = true;
+        if (result.message === 'low_confidence') {
+             ocrMessage.value = `AI nhận diện: ${result.reading} (Độ tin cậy thấp, vui lòng kiểm tra lại)`;
+        } else {
+             ocrMessage.value = `AI nhận diện thành công: ${result.reading} (${Math.round(result.confidence * 100)}%)`;
+        }
+    }
+};
+
+const handleOcrError = (err) => {
+    ocrIsError.value = true;
+    ocrMessage.value = err;
+    isOcrActive.value = false;
 };
 
 const submitMeter = async () => {
@@ -140,6 +180,8 @@ const submitMeter = async () => {
         // Refresh form
         form.electricOld = form.electricNew;
         form.waterOld = form.waterNew;
+        ocrMessage.value = '';
+        isOcrActive.value = false;
     } catch (err) {
         alert(err.message || 'Có lỗi xảy ra');
     } finally {

@@ -18,11 +18,11 @@
 | Phase 3 — Hợp đồng & Khách thuê   | 4         | 4          | 100%   |
 | Phase 4 — Điện nước & Hóa đơn     | 5         | 5          | 100%   |
 | Phase 5 — Thanh toán SePay        | 4         | 4          | 100%   |
-| Phase 6 — AI OCR                  | 3         | 0          | 0%     |
+| Phase 6 — AI OCR                  | 3         | 3          | 100%   |
 | Phase 7 — AI Ghép phòng           | 3         | 0          | 0%     |
 | Phase 8 — Báo cáo & Dashboard     | 3         | 0          | 0%     |
 | Phase 9 — Polish & Deploy         | 4         | 0          | 0%     |
-| **TỔNG**                          | **44**    | **31**     | **70%** |
+| **TỔNG**                          | **44**    | **34**     | **77%** |
 
 ---
 
@@ -103,9 +103,9 @@
 
 | #   | Task                                            | Done | Commit | Ngày | Note |
 | --- | ----------------------------------------------- | ---- | ------ | ---- | ---- |
-| 6.1 | Python: OCR service (EasyOCR + OpenCV pipeline) | [ ]  | —      | —    | —    |
-| 6.2 | FastAPI: POST /ocr/meter endpoint               | [ ]  | —      | —    | —    |
-| 6.3 | Backend proxy + Frontend OcrUploader.vue        | [ ]  | —      | —    | —    |
+| 6.1 | Python: OCR service (EasyOCR + OpenCV pipeline) | [x]  | TBD | 11/05 | —    |
+| 6.2 | FastAPI: POST /ocr/meter endpoint               | [x]  | TBD | 11/05 | —    |
+| 6.3 | Backend proxy + Frontend OcrUploader.vue        | [x]  | TBD | 11/05 | —    |
 
 ---
 

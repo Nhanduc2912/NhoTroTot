@@ -14,7 +14,7 @@
 | --------------------------------- | --------- | ---------- | ------ |
 | Phase 0 — Setup & Infrastructure  | 7         | 7          | 100%   |
 | Phase 1 — Auth & Core Models      | 5         | 5          | 100%   |
-| Phase 2 — Quản lý phòng & khu trọ | 6         | 0          | 0%     |
+| Phase 2 — Quản lý phòng & khu trọ | 6         | 6          | 100%   |
 | Phase 3 — Hợp đồng & Khách thuê   | 4         | 0          | 0%     |
 | Phase 4 — Điện nước & Hóa đơn     | 5         | 0          | 0%     |
 | Phase 5 — Thanh toán SePay        | 4         | 0          | 0%     |
@@ -22,7 +22,7 @@
 | Phase 7 — AI Ghép phòng           | 3         | 0          | 0%     |
 | Phase 8 — Báo cáo & Dashboard     | 3         | 0          | 0%     |
 | Phase 9 — Polish & Deploy         | 4         | 0          | 0%     |
-| **TỔNG**                          | **44**    | **12**     | **27%** |
+| **TỔNG**                          | **44**    | **18**     | **40%** |
 
 ---
 
@@ -56,12 +56,12 @@
 
 | #   | Task                                             | Done | Commit | Ngày | Note |
 | --- | ------------------------------------------------ | ---- | ------ | ---- | ---- |
-| 2.1 | API: CRUD Properties (khu trọ) — Landlord        | [ ]  | —      | —    | —    |
-| 2.2 | API: CRUD Rooms + PATCH status — Landlord        | [ ]  | —      | —    | —    |
-| 2.3 | API: GET /rooms (public, có filter quận/giá)     | [ ]  | —      | —    | —    |
-| 2.4 | Frontend: PropertiesView + RoomsView (Landlord)  | [ ]  | —      | —    | —    |
-| 2.5 | Frontend: HomeView tìm phòng + bộ lọc (Tenant)   | [ ]  | —      | —    | —    |
-| 2.6 | Frontend: Leaflet map hiển thị phòng trên bản đồ | [ ]  | —      | —    | —    |
+| 2.1 | API: CRUD Properties (khu trọ) — Landlord        | [x]  | TBD    | 11/05 | —    |
+| 2.2 | API: CRUD Rooms + PATCH status — Landlord        | [x]  | TBD    | 11/05 | —    |
+| 2.3 | API: GET /rooms (public, có filter quận/giá)     | [x]  | TBD    | 11/05 | —    |
+| 2.4 | Frontend: PropertiesView + RoomsView (Landlord)  | [x]  | TBD    | 11/05 | —    |
+| 2.5 | Frontend: HomeView tìm phòng + bộ lọc (Tenant)   | [x]  | TBD    | 11/05 | —    |
+| 2.6 | Frontend: Leaflet map hiển thị phòng trên bản đồ | [x]  | TBD    | 11/05 | —    |
 
 ---
 

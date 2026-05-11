@@ -4,9 +4,10 @@ import { useAuthStore } from '@/stores/auth.store';
 const routes = [
   { path: '/login', component: () => import('@/views/auth/LoginView.vue'), meta: { requiresAuth: false } },
   { path: '/register', component: () => import('@/views/auth/RegisterView.vue'), meta: { requiresAuth: false } },
-  // Placeholders
-  { path: '/', component: { template: '<div>Trang chủ Tenant (Đang cập nhật)</div>' }, meta: { requiresAuth: false } },
-  { path: '/dashboard', component: { template: '<div>Dashboard Chủ trọ (Đang cập nhật)</div>' }, meta: { requiresAuth: true, role: 'Landlord' } },
+  { path: '/', component: () => import('@/views/tenant/HomeView.vue'), meta: { requiresAuth: false } },
+  { path: '/dashboard', component: { template: '<div>Dashboard Chủ trọ (Đang cập nhật) <br><router-link to="/properties">Quản lý khu trọ</router-link> <br><router-link to="/manage-rooms">Quản lý phòng</router-link></div>' }, meta: { requiresAuth: true, role: 'Landlord' } },
+  { path: '/properties', component: () => import('@/views/landlord/PropertiesView.vue'), meta: { requiresAuth: true, role: 'Landlord' } },
+  { path: '/manage-rooms', component: () => import('@/views/landlord/RoomsView.vue'), meta: { requiresAuth: true, role: 'Landlord' } },
   { path: '/:pathMatch(.*)*', redirect: '/' }
 ];
 

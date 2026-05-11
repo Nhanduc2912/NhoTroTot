@@ -55,6 +55,8 @@ builder.Services.AddCors(opt => opt.AddPolicy("DevPolicy", p =>
 
 // Services
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<IPropertyService, PropertyService>();
+builder.Services.AddScoped<IRoomService, RoomService>();
 
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();

@@ -1,0 +1,37 @@
+# === .NET ===
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.Development.json
+appsettings.Production.json
+
+# === Node / VueJS ===
+node_modules/
+dist/
+.vite/
+frontend/.env
+frontend/.env.local
+.DS_Store
+
+# === Python ===
+ai-service/venv/
+ai-service/__pycache__/
+*.pyc
+.pytest_cache/
+
+# === Docker ===
+postgres_data/
+
+# === OS ===
+Thumbs.db
+desktop.ini
+
+# === IDE ===
+.vscode/settings.json
+.idea/
+*.swp
+
+# === Uploads ===
+backend/NhaTroTot.Api/uploads/

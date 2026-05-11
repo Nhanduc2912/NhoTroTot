@@ -1,0 +1,6 @@
+@NhaTroTot.Api_HostAddress = http://localhost:5262
+
+GET {{NhaTroTot.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

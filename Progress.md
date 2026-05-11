@@ -1,0 +1,169 @@
+# PROGRESS.md — NhàTrọ Tốt · Theo dõi tiến trình
+
+> **AI Agent:** Cập nhật file này sau MỖI lần commit. Đổi `[ ]` → `[x]`, ghi commit hash và ngày.
+
+**Repo:** https://github.com/Nhanduc2912/NhoTroTot  
+**Branch làm việc:** `develop`  
+**Cập nhật lần cuối:** _(agent điền)_
+
+---
+
+## 📊 Tổng quan tiến độ
+
+| Phase                             | Tổng task | Hoàn thành | %      |
+| --------------------------------- | --------- | ---------- | ------ |
+| Phase 0 — Setup & Infrastructure  | 7         | 0          | 0%     |
+| Phase 1 — Auth & Core Models      | 5         | 0          | 0%     |
+| Phase 2 — Quản lý phòng & khu trọ | 6         | 0          | 0%     |
+| Phase 3 — Hợp đồng & Khách thuê   | 4         | 0          | 0%     |
+| Phase 4 — Điện nước & Hóa đơn     | 5         | 0          | 0%     |
+| Phase 5 — Thanh toán SePay        | 4         | 0          | 0%     |
+| Phase 6 — AI OCR                  | 3         | 0          | 0%     |
+| Phase 7 — AI Ghép phòng           | 3         | 0          | 0%     |
+| Phase 8 — Báo cáo & Dashboard     | 3         | 0          | 0%     |
+| Phase 9 — Polish & Deploy         | 4         | 0          | 0%     |
+| **TỔNG**                          | **44**    | **0**      | **0%** |
+
+---
+
+## Phase 0 — Setup & Infrastructure
+
+| #   | Task                                                      | Done | Commit | Ngày | Note |
+| --- | --------------------------------------------------------- | ---- | ------ | ---- | ---- |
+| 0.1 | Khởi tạo repo + branch develop                            | [ ]  | —      | —    | —    |
+| 0.2 | Tạo solution ASP.NET Core 8 (Api + Core + Infrastructure) | [ ]  | —      | —    | —    |
+| 0.3 | Setup EF Core + PostgreSQL + AppDbContext                 | [ ]  | —      | —    | —    |
+| 0.4 | Tạo tất cả Entities + Enums + Migration đầu tiên          | [ ]  | —      | —    | —    |
+| 0.5 | Setup VueJS 3 + Vite + Tailwind v4 + Pinia + Router       | [ ]  | —      | —    | —    |
+| 0.6 | Setup Python FastAPI + venv + requirements.txt            | [ ]  | —      | —    | —    |
+| 0.7 | Docker Compose cho PostgreSQL + pgAdmin                   | [ ]  | —      | —    | —    |
+
+---
+
+## Phase 1 — Auth & Core Models
+
+| #   | Task                                                 | Done | Commit | Ngày | Note |
+| --- | ---------------------------------------------------- | ---- | ------ | ---- | ---- |
+| 1.1 | ASP.NET Identity tích hợp, seed role Landlord/Tenant | [ ]  | —      | —    | —    |
+| 1.2 | API: POST /auth/register, POST /auth/login (JWT)     | [ ]  | —      | —    | —    |
+| 1.3 | API: POST /auth/refresh, GET /auth/me                | [ ]  | —      | —    | —    |
+| 1.4 | Frontend: trang Login + Register (2 role)            | [ ]  | —      | —    | —    |
+| 1.5 | Frontend: Pinia auth store + axios interceptor JWT   | [ ]  | —      | —    | —    |
+
+---
+
+## Phase 2 — Quản lý phòng & khu trọ
+
+| #   | Task                                             | Done | Commit | Ngày | Note |
+| --- | ------------------------------------------------ | ---- | ------ | ---- | ---- |
+| 2.1 | API: CRUD Properties (khu trọ) — Landlord        | [ ]  | —      | —    | —    |
+| 2.2 | API: CRUD Rooms + PATCH status — Landlord        | [ ]  | —      | —    | —    |
+| 2.3 | API: GET /rooms (public, có filter quận/giá)     | [ ]  | —      | —    | —    |
+| 2.4 | Frontend: PropertiesView + RoomsView (Landlord)  | [ ]  | —      | —    | —    |
+| 2.5 | Frontend: HomeView tìm phòng + bộ lọc (Tenant)   | [ ]  | —      | —    | —    |
+| 2.6 | Frontend: Leaflet map hiển thị phòng trên bản đồ | [ ]  | —      | —    | —    |
+
+---
+
+## Phase 3 — Hợp đồng & Khách thuê
+
+| #   | Task                                                    | Done | Commit | Ngày | Note |
+| --- | ------------------------------------------------------- | ---- | ------ | ---- | ---- |
+| 3.1 | API: POST /contracts (tạo HĐ) + Migration               | [ ]  | —      | —    | —    |
+| 3.2 | API: GET /contracts, PATCH /contracts/{id}/terminate    | [ ]  | —      | —    | —    |
+| 3.3 | Frontend: TenantsView — danh sách khách + HĐ (Landlord) | [ ]  | —      | —    | —    |
+| 3.4 | Frontend: ContractView — xem HĐ của mình (Tenant)       | [ ]  | —      | —    | —    |
+
+---
+
+## Phase 4 — Điện nước & Hóa đơn
+
+| #   | Task                                                 | Done | Commit | Ngày | Note |
+| --- | ---------------------------------------------------- | ---- | ------ | ---- | ---- |
+| 4.1 | API: POST /meters (nhập chỉ số thủ công)             | [ ]  | —      | —    | —    |
+| 4.2 | Logic tính hóa đơn tự động (InvoiceService)          | [ ]  | —      | —    | —    |
+| 4.3 | API: POST /invoices/generate từ meterId              | [ ]  | —      | —    | —    |
+| 4.4 | Frontend: MeterView — form nhập chỉ số (Landlord)    | [ ]  | —      | —    | —    |
+| 4.5 | Frontend: InvoicesView — danh sách hóa đơn cả 2 role | [ ]  | —      | —    | —    |
+
+---
+
+## Phase 5 — Thanh toán SePay
+
+| #   | Task                                                | Done | Commit | Ngày | Note |
+| --- | --------------------------------------------------- | ---- | ------ | ---- | ---- |
+| 5.1 | API: POST /payments/create → tạo nội dung CK + QR   | [ ]  | —      | —    | —    |
+| 5.2 | API: POST /payments/webhook (SePay callback)        | [ ]  | —      | —    | —    |
+| 5.3 | API: GET /payments/status/{invoiceId} — polling     | [ ]  | —      | —    | —    |
+| 5.4 | Frontend: PaymentQR.vue + polling xác nhận realtime | [ ]  | —      | —    | —    |
+
+---
+
+## Phase 6 — AI OCR đồng hồ điện/nước
+
+| #   | Task                                            | Done | Commit | Ngày | Note |
+| --- | ----------------------------------------------- | ---- | ------ | ---- | ---- |
+| 6.1 | Python: OCR service (EasyOCR + OpenCV pipeline) | [ ]  | —      | —    | —    |
+| 6.2 | FastAPI: POST /ocr/meter endpoint               | [ ]  | —      | —    | —    |
+| 6.3 | Backend proxy + Frontend OcrUploader.vue        | [ ]  | —      | —    | —    |
+
+---
+
+## Phase 7 — AI Ghép phòng
+
+| #   | Task                                           | Done | Commit | Ngày | Note |
+| --- | ---------------------------------------------- | ---- | ------ | ---- | ---- |
+| 7.1 | API: CRUD /roommates/profile (Tenant)          | [ ]  | —      | —    | —    |
+| 7.2 | Python: Cosine Similarity matching service     | [ ]  | —      | —    | —    |
+| 7.3 | Frontend: RoommateView — hồ sơ + kết quả gợi ý | [ ]  | —      | —    | —    |
+
+---
+
+## Phase 8 — Báo cáo & Dashboard
+
+| #   | Task                                                  | Done | Commit | Ngày | Note |
+| --- | ----------------------------------------------------- | ---- | ------ | ---- | ---- |
+| 8.1 | API: GET /reports/revenue + /reports/debt             | [ ]  | —      | —    | —    |
+| 8.2 | Frontend: DashboardView (Landlord) — cards tổng quan  | [ ]  | —      | —    | —    |
+| 8.3 | Frontend: ReportsView — Chart.js doanh thu theo tháng | [ ]  | —      | —    | —    |
+
+---
+
+## Phase 9 — Polish & Deploy
+
+| #   | Task                                  | Done | Commit | Ngày | Note |
+| --- | ------------------------------------- | ---- | ------ | ---- | ---- |
+| 9.1 | Email thông báo hóa đơn (MailKit)     | [ ]  | —      | —    | —    |
+| 9.2 | Maintenance Tickets (báo hỏng)        | [ ]  | —      | —    | —    |
+| 9.3 | Deploy Backend lên Railway + env vars | [ ]  | —      | —    | —    |
+| 9.4 | Deploy Frontend lên Vercel + env vars | [ ]  | —      | —    | —    |
+
+---
+
+## 🐛 Bugs đang mở
+
+| #   | Mô tả       | Phát hiện | Ưu tiên | Trạng thái |
+| --- | ----------- | --------- | ------- | ---------- |
+| —   | _(chưa có)_ | —         | —       | —          |
+
+---
+
+## 📝 Quyết định kỹ thuật đã ghi nhận
+
+| Ngày | Quyết định                   | Lý do                             |
+| ---- | ---------------------------- | --------------------------------- |
+| —    | Dùng Code First EF Core 8    | Không tạo DB thủ công, dễ migrate |
+| —    | SePay + ngrok thay vì VNPay  | Không cần đăng ký doanh nghiệp    |
+| —    | Polling 3s thay vì WebSocket | Đơn giản hơn, đủ cho demo         |
+| —    | VueJS (không Vue + React)    | 1 framework, 5 người dễ phối hợp  |
+
+---
+
+## 🔗 Links quan trọng
+
+- **Repo:** https://github.com/Nhanduc2912/NhoTroTot
+- **SePay Dashboard:** https://my.sepay.vn
+- **pgAdmin local:** http://localhost:5050
+- **API Swagger:** http://localhost:5000/swagger
+- **AI Service Docs:** http://localhost:8000/docs
+- **Frontend Dev:** http://localhost:5173

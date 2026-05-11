@@ -13,7 +13,7 @@
 | Phase                             | Tổng task | Hoàn thành | %      |
 | --------------------------------- | --------- | ---------- | ------ |
 | Phase 0 — Setup & Infrastructure  | 7         | 7          | 100%   |
-| Phase 1 — Auth & Core Models      | 5         | 0          | 0%     |
+| Phase 1 — Auth & Core Models      | 5         | 5          | 100%   |
 | Phase 2 — Quản lý phòng & khu trọ | 6         | 0          | 0%     |
 | Phase 3 — Hợp đồng & Khách thuê   | 4         | 0          | 0%     |
 | Phase 4 — Điện nước & Hóa đơn     | 5         | 0          | 0%     |
@@ -22,7 +22,7 @@
 | Phase 7 — AI Ghép phòng           | 3         | 0          | 0%     |
 | Phase 8 — Báo cáo & Dashboard     | 3         | 0          | 0%     |
 | Phase 9 — Polish & Deploy         | 4         | 0          | 0%     |
-| **TỔNG**                          | **44**    | **7**      | **16%** |
+| **TỔNG**                          | **44**    | **12**     | **27%** |
 
 ---
 
@@ -44,11 +44,11 @@
 
 | #   | Task                                                 | Done | Commit | Ngày | Note |
 | --- | ---------------------------------------------------- | ---- | ------ | ---- | ---- |
-| 1.1 | ASP.NET Identity tích hợp, seed role Landlord/Tenant | [ ]  | —      | —    | —    |
-| 1.2 | API: POST /auth/register, POST /auth/login (JWT)     | [ ]  | —      | —    | —    |
-| 1.3 | API: POST /auth/refresh, GET /auth/me                | [ ]  | —      | —    | —    |
-| 1.4 | Frontend: trang Login + Register (2 role)            | [ ]  | —      | —    | —    |
-| 1.5 | Frontend: Pinia auth store + axios interceptor JWT   | [ ]  | —      | —    | —    |
+| 1.1 | ASP.NET Identity tích hợp, seed role Landlord/Tenant | [x]  | TBD    | 11/05 | —    |
+| 1.2 | API: POST /auth/register, POST /auth/login (JWT)     | [x]  | TBD    | 11/05 | —    |
+| 1.3 | API: POST /auth/refresh, GET /auth/me                | [x]  | TBD    | 11/05 | —    |
+| 1.4 | Frontend: trang Login + Register (2 role)            | [x]  | TBD    | 11/05 | —    |
+| 1.5 | Frontend: Pinia auth store + axios interceptor JWT   | [x]  | TBD    | 11/05 | —    |
 
 ---
 

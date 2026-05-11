@@ -16,13 +16,13 @@
 | Phase 1 — Auth & Core Models      | 5         | 5          | 100%   |
 | Phase 2 — Quản lý phòng & khu trọ | 6         | 6          | 100%   |
 | Phase 3 — Hợp đồng & Khách thuê   | 4         | 4          | 100%   |
-| Phase 4 — Điện nước & Hóa đơn     | 5         | 0          | 0%     |
+| Phase 4 — Điện nước & Hóa đơn     | 5         | 5          | 100%   |
 | Phase 5 — Thanh toán SePay        | 4         | 0          | 0%     |
 | Phase 6 — AI OCR                  | 3         | 0          | 0%     |
 | Phase 7 — AI Ghép phòng           | 3         | 0          | 0%     |
 | Phase 8 — Báo cáo & Dashboard     | 3         | 0          | 0%     |
 | Phase 9 — Polish & Deploy         | 4         | 0          | 0%     |
-| **TỔNG**                          | **44**    | **22**     | **50%** |
+| **TỔNG**                          | **44**    | **27**     | **61%** |
 
 ---
 
@@ -80,11 +80,11 @@
 
 | #   | Task                                                 | Done | Commit | Ngày | Note |
 | --- | ---------------------------------------------------- | ---- | ------ | ---- | ---- |
-| 4.1 | API: POST /meters (nhập chỉ số thủ công)             | [ ]  | —      | —    | —    |
-| 4.2 | Logic tính hóa đơn tự động (InvoiceService)          | [ ]  | —      | —    | —    |
-| 4.3 | API: POST /invoices/generate từ meterId              | [ ]  | —      | —    | —    |
-| 4.4 | Frontend: MeterView — form nhập chỉ số (Landlord)    | [ ]  | —      | —    | —    |
-| 4.5 | Frontend: InvoicesView — danh sách hóa đơn cả 2 role | [ ]  | —      | —    | —    |
+| 4.1 | API: POST /meters (nhập chỉ số thủ công)             | [x]  | TBD | 11/05 | —    |
+| 4.2 | Logic tính hóa đơn tự động (InvoiceService)          | [x]  | TBD | 11/05 | —    |
+| 4.3 | API: POST /invoices/generate từ meterId              | [x]  | TBD | 11/05 | —    |
+| 4.4 | Frontend: MeterView — form nhập chỉ số (Landlord)    | [x]  | TBD | 11/05 | —    |
+| 4.5 | Frontend: InvoicesView — danh sách hóa đơn cả 2 role | [x]  | TBD | 11/05 | —    |
 
 ---
 

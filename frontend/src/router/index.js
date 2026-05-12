@@ -11,10 +11,12 @@ const routes = [
   { path: '/tenants', component: () => import('@/views/landlord/TenantsView.vue'), meta: { requiresAuth: true, role: 'Landlord' } },
   { path: '/meters', component: () => import('@/views/landlord/MeterView.vue'), meta: { requiresAuth: true, role: 'Landlord' } },
   { path: '/invoices', component: () => import('@/views/landlord/InvoicesView.vue'), meta: { requiresAuth: true, role: 'Landlord' } },
-  { path: '/reports', component: () => import('@/views/landlord/ReportsView.vue'), meta: { requiresAuth: true, role: 'Landlord' } },
+  { path: '/invoices', component: () => import('@/views/landlord/InvoicesView.vue'), meta: { requiresAuth: true, role: 'Landlord' } },
+  { path: '/manage-tickets', component: () => import('@/views/landlord/TicketsView.vue'), meta: { requiresAuth: true, role: 'Landlord' } },
   { path: '/my-contracts', component: () => import('@/views/tenant/ContractView.vue'), meta: { requiresAuth: true, role: 'Tenant' } },
   { path: '/my-invoices', component: () => import('@/views/tenant/InvoiceView.vue'), meta: { requiresAuth: true, role: 'Tenant' } },
   { path: '/roommates', component: () => import('@/views/tenant/RoommateView.vue'), meta: { requiresAuth: true, role: 'Tenant' } },
+  { path: '/tickets', component: () => import('@/views/tenant/TicketView.vue'), meta: { requiresAuth: true, role: 'Tenant' } },
   { path: '/:pathMatch(.*)*', redirect: '/' }
 ];
 

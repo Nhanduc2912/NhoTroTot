@@ -12,7 +12,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Database — Code First
 builder.Services.AddDbContext<AppDbContext>(opt =>
-    opt.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+    opt.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // Identity
 builder.Services.AddIdentity<User, IdentityRole<int>>(opt =>
@@ -64,6 +64,7 @@ builder.Services.AddScoped<IPaymentService, PaymentService>();
 builder.Services.AddScoped<INotificationService, NotificationService>();
 builder.Services.AddScoped<IRoommateService, RoommateService>();
 builder.Services.AddScoped<IReportService, ReportService>();
+builder.Services.AddScoped<ITicketService, TicketService>();
 builder.Services.AddHttpClient<IAiProxyService, AiProxyService>(c =>
     c.BaseAddress = new Uri(builder.Configuration["AiService:BaseUrl"]!));
 

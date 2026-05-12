@@ -11,6 +11,7 @@ public class User : IdentityUser<int>
     public UserRole Role { get; set; }
     public string? AvatarUrl { get; set; }
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+    public bool IsActive { get; set; } = true;
 
     public ICollection<Property> Properties { get; set; } = new List<Property>();
     public ICollection<Contract> Contracts { get; set; } = new List<Contract>();

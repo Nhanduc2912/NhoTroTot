@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "framer-motion": "^12.38.0",
+    "tailwindcss": "^4.3.0"
+  }
+}

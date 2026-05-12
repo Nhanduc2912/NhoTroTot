@@ -58,5 +58,11 @@ public class AppDbContext : IdentityDbContext<User, IdentityRole<int>, int>
         builder.Entity<Payment>().Property(p => p.Amount).HasPrecision(18, 0);
 
         builder.Entity<RoommateProfile>().Property(r => r.Budget).HasPrecision(18, 0);
+
+        // Disable cascade delete globally
+        foreach (var relationship in builder.Model.GetEntityTypes().SelectMany(e => e.GetForeignKeys()))
+        {
+            relationship.DeleteBehavior = DeleteBehavior.Restrict;
+        }
     }
 }
